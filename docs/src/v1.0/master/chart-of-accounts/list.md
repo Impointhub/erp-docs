@@ -1,6 +1,7 @@
 # List Chart of Accounts
 
 - Location: `/master/chart-of-accounts`
+- Required Permission: `chart-of-accounts:read`
 
 ## Scenarios
 

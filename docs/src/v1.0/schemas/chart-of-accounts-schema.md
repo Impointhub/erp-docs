@@ -10,6 +10,7 @@ Collection Name: `chart_of_accounts`
 | `code` | String | Unique account code (for example, `11100` for Cash or `5100` for Rent Expense). |
 | `name` | String | Unique Name of the account (for example, `Cash on Hand` or `Sales Revenue`). |
 | `account_role` | String | Optional classification field that defines an account's role without hardcoding account codes, names, or IDs in application code. |
+| `subledger` | String | Optional classification field that identifies the type of subsidiary ledger associated with an account, such as customer, supplier, inventory, or fixed asset. |
 | `normal_balance` | String | Default balance side (`debit` or `credit`). |
 | `is_group` | Boolean | Shows whether journal entries can post directly to this account (`true` for detail accounts, `false` for group accounts). |
 | `notes` | String | Extra notes describing the account purpose. |

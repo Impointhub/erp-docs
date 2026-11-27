@@ -1,5 +1,8 @@
 # Update Chart of Account
 
+- Location: `/master/chart-of-accounts/:id/edit`
+- Required Permission: `chart-of-accounts:update`
+
 ## Scenarios
 
 | 3.1.4.S Success Scenarios |

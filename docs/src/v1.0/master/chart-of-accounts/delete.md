@@ -1,5 +1,8 @@
 # Delete Chart of Account
 
+- Location: `/master/chart-of-accounts/:id` (Delete Button)
+- Required Permission: `chart-of-accounts:delete`
+
 ## Scenarios
 
 | 3.1.5.S Success Scenarios |

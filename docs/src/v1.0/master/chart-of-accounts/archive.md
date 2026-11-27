@@ -1,5 +1,8 @@
 # Archive Chart of Account
 
+- Location: `/master/chart-of-accounts/:id` (Archive Button)
+- Required Permission: `chart-of-accounts:update`
+
 ## Scenarios
 
 | 3.1.6.S Success Scenarios |

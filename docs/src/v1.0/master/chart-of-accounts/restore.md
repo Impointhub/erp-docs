@@ -1,5 +1,8 @@
 # Restore Chart of Account
 
+- Location: `/master/chart-of-accounts/:id` (Restore Button)
+- Required Permission: `chart-of-accounts:update`
+
 ## Scenarios
 
 | 3.1.7.S Success Scenarios |
