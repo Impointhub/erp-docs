@@ -1,0 +1,13 @@
+# Read Role
+
+- Location: `/administrator/roles/:id`
+
+## Scenarios
+
+| 3.5.3.S Success Scenarios |
+| ---- |
+| [3.5.3.S1. Read role succeeds.](./read/s1) |
+
+| 3.5.3.F Failed Scenarios |
+| ---- |
+| [3.5.3.F1. Read role fails when the user is not authenticated.](./read/f1) |

@@ -1,0 +1,247 @@
+[
+  {
+    "text": "Documentation",
+    "items": [
+      {
+        "text": "Introduction",
+        "link": "/v1.0/"
+      },
+      {
+        "text": "Sitemap",
+        "link": "/v1.0/sitemap"
+      }
+    ]
+  },
+  {
+    "text": "General",
+    "link": "/v1.0/general/",
+    "items": [
+      {
+        "text": "Auth",
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/general/auth/about" },
+          { "text": "Signup", "link": "/v1.0/general/auth/signup" },
+          { "text": "Verify Email", "link": "/v1.0/general/auth/verify-email" },
+          { "text": "Signin", "link": "/v1.0/general/auth/signin" },
+          { "text": "Signout", "link": "/v1.0/general/auth/signout" },
+          { "text": "Forgot Password", "link": "/v1.0/general/auth/forgot-password" },
+          { "text": "Reset Password", "link": "/v1.0/general/auth/reset-password" }
+        ]
+      },
+      {
+        "text": "My Account",
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/general/my-account/about" },
+          { "text": "Update Profile", "link": "/v1.0/general/my-account/update-profile" },
+          { "text": "Update Username", "link": "/v1.0/general/my-account/update-username" },
+          { "text": "Update Email", "link": "/v1.0/general/my-account/update-email" },
+          { "text": "Update Password", "link": "/v1.0/general/my-account/update-password" }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Administrator",
+    "link": "/v1.0/administrator/",
+    "items": [
+      {
+        "text": "Users", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/administrator/users/about" },
+          { "text": "Create", "link": "/v1.0/administrator/users/create" },
+          { "text": "List", "link": "/v1.0/administrator/users/list" },
+          { "text": "Read", "link": "/v1.0/administrator/users/read" },
+          { "text": "Update", "link": "/v1.0/administrator/users/update" },
+          { "text": "Delete", "link": "/v1.0/administrator/users/delete" },
+          { "text": "Archive", "link": "/v1.0/administrator/users/archive" },
+          { "text": "Restore", "link": "/v1.0/administrator/users/restore" }
+        ]
+      },
+      {
+        "text": "Roles", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/administrator/roles/about" },
+          { "text": "Create", "link": "/v1.0/administrator/roles/create" },
+          { "text": "List", "link": "/v1.0/administrator/roles/list" },
+          { "text": "Read", "link": "/v1.0/administrator/roles/read" },
+          { "text": "Update", "link": "/v1.0/administrator/roles/update" },
+          { "text": "Delete", "link": "/v1.0/administrator/roles/delete" },
+          { "text": "Archive", "link": "/v1.0/administrator/roles/archive" },
+          { "text": "Restore", "link": "/v1.0/administrator/roles/restore" }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Master",
+    "link": "/v1.0/master/",
+    "items": [
+      {
+        "text": "Chart of Accounts", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/master/chart-of-accounts/about" },
+          { "text": "Create", "link": "/v1.0/master/chart-of-accounts/create" },
+          { "text": "List", "link": "/v1.0/master/chart-of-accounts/list" },
+          { "text": "Read", "link": "/v1.0/master/chart-of-accounts/read" },
+          { "text": "Update", "link": "/v1.0/master/chart-of-accounts/update" },
+          { "text": "Delete", "link": "/v1.0/master/chart-of-accounts/delete" },
+          { "text": "Archive", "link": "/v1.0/master/chart-of-accounts/archive" },
+          { "text": "Restore", "link": "/v1.0/master/chart-of-accounts/restore" }
+        ]
+      },
+      {
+        "text": "Allocations", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/master/allocations/about" },
+          { "text": "Create", "link": "/v1.0/master/allocations/create" },
+          { "text": "List", "link": "/v1.0/master/allocations/list" },
+          { "text": "Read", "link": "/v1.0/master/allocations/read" },
+          { "text": "Update", "link": "/v1.0/master/allocations/update" },
+          { "text": "Delete", "link": "/v1.0/master/allocations/delete" },
+          { "text": "Archive", "link": "/v1.0/master/allocations/archive" },
+          { "text": "Restore", "link": "/v1.0/master/allocations/restore" }
+        ]
+      },
+      {
+        "text": "Supplier Groups", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/master/supplier-groups/about" },
+          { "text": "Create", "link": "/v1.0/master/supplier-groups/create" },
+          { "text": "List", "link": "/v1.0/master/supplier-groups/list" },
+          { "text": "Read", "link": "/v1.0/master/supplier-groups/read" },
+          { "text": "Update", "link": "/v1.0/master/supplier-groups/update" },
+          { "text": "Delete", "link": "/v1.0/master/supplier-groups/delete" }
+        ]
+      },
+      {
+        "text": "Suppliers", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/master/suppliers/about" },
+          { "text": "Create", "link": "/v1.0/master/suppliers/create" },
+          { "text": "List", "link": "/v1.0/master/suppliers/list" },
+          { "text": "Read", "link": "/v1.0/master/suppliers/read" },
+          { "text": "Update", "link": "/v1.0/master/suppliers/update" },
+          { "text": "Delete", "link": "/v1.0/master/suppliers/delete" }
+        ]
+      },
+      {
+        "text": "Customer Groups", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/master/customer-groups/about" },
+          { "text": "Create", "link": "/v1.0/master/customer-groups/create" },
+          { "text": "List", "link": "/v1.0/master/customer-groups/list" },
+          { "text": "Read", "link": "/v1.0/master/customer-groups/read" },
+          { "text": "Update", "link": "/v1.0/master/customer-groups/update" },
+          { "text": "Delete", "link": "/v1.0/master/customer-groups/delete" }
+        ]
+      },
+      {
+        "text": "Customers", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/master/customers/about" },
+          { "text": "Create", "link": "/v1.0/master/customers/create" },
+          { "text": "List", "link": "/v1.0/master/customers/list" },
+          { "text": "Read", "link": "/v1.0/master/customers/read" },
+          { "text": "Update", "link": "/v1.0/master/customers/update" },
+          { "text": "Delete", "link": "/v1.0/master/customers/delete" }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Finance",
+    "link": "/v1.0/finance/",
+    "items": [
+      {
+        "text": "Payment Orders", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/finance/payment-orders/about" },
+          { "text": "Create", "link": "/v1.0/finance/payment-orders/create" },
+          { "text": "List", "link": "/v1.0/finance/payment-orders/list" },
+          { "text": "Read", "link": "/v1.0/finance/payment-orders/read" },
+          { "text": "Update", "link": "/v1.0/finance/payment-orders/update" },
+          { "text": "Cancel", "link": "/v1.0/finance/payment-orders/cancel" },
+          { "text": "Approve Submission", "link": "/v1.0/finance/payment-orders/approve-submission" },
+          { "text": "Reject Submission", "link": "/v1.0/finance/payment-orders/reject-submission" },
+          { "text": "Approve Revision", "link": "/v1.0/finance/payment-orders/approve-revision" },
+          { "text": "Reject Revision", "link": "/v1.0/finance/payment-orders/reject-revision" },
+          { "text": "Approve Cancellation", "link": "/v1.0/finance/payment-orders/approve-cancellation" },
+          { "text": "Reject Cancellation", "link": "/v1.0/finance/payment-orders/reject-cancellation" }
+        ]
+      },
+      {
+        "text": "Cash Payments", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/finance/cash-payments/about" },
+          { "text": "Cash In", "link": "/v1.0/finance/cash-payments/cash-in" },
+          { "text": "Cash Out", "link": "/v1.0/finance/cash-payments/cash-out" },
+          { "text": "List", "link": "/v1.0/finance/cash-payments/list" },
+          { "text": "Read", "link": "/v1.0/finance/cash-payments/read" },
+          { "text": "Update", "link": "/v1.0/finance/cash-payments/update" },
+          { "text": "Cancel", "link": "/v1.0/finance/cash-payments/cancel" },
+          { "text": "Approve Cancellation", "link": "/v1.0/finance/cash-payments/approve-cancellation" },
+          { "text": "Reject Cancellation", "link": "/v1.0/finance/cash-payments/reject-cancellation" }
+        ]
+      },
+      {
+        "text": "Bank Payments", 
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/finance/bank-payments/about" },
+          { "text": "Bank In", "link": "/v1.0/finance/bank-payments/bank-in" },
+          { "text": "Bank Out", "link": "/v1.0/finance/bank-payments/bank-out" },
+          { "text": "List", "link": "/v1.0/finance/bank-payments/list" },
+          { "text": "Read", "link": "/v1.0/finance/bank-payments/read" },
+          { "text": "Update", "link": "/v1.0/finance/bank-payments/update" },
+          { "text": "Cancel", "link": "/v1.0/finance/bank-payments/cancel" },
+          { "text": "Approve Cancellation", "link": "/v1.0/finance/bank-payments/approve-cancellation" },
+          { "text": "Reject Cancellation", "link": "/v1.0/finance/bank-payments/reject-cancellation" }
+        ]
+      },
+      {
+        "text": "Cash Report", 
+        "link": "/v1.0/finance/cash-report/about"
+      },
+      {
+        "text": "Bank Report", 
+        "link": "/v1.0/finance/bank-report/about"
+      }
+    ]
+  },
+  {
+    "text": "Accounting",
+    "link": "/v1.0/accounting/",
+    "items": [
+      { "text": "General Ledger", "link": "/v1.0/accounting/general-ledger/about" }
+    ]
+  },
+  {
+    "text": "Resources",
+    "items": [
+      {
+        "text": "Architecture Decision Records",
+        "link": "/v1.0/architecture-decision-records"
+      },
+      {
+        "text": "Development Roadmap",
+        "link": "/v1.0/development-roadmap"
+      },
+      {
+        "text": "Developer Resources",
+        "link": "/v1.0/developer-resources"
+      }
+    ]
+  }
+]
