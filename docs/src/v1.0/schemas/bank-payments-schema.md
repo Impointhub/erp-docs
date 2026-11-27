@@ -39,7 +39,7 @@ Collection Name: `bank_payments`
 
 | Field | Reference | Description |
 | --- | --- | --- |
-| `bank_account_id` | `chart_of_accounts._id` | References the postable bank ledger account (account_role: "bank", is_postable: true) in chart_of_accounts used to disburse or receive funds. |
+| `bank_account_id` | `chart_of_accounts._id` | References the postable bank ledger account (account_role: "bank", is_group: true) in chart_of_accounts used to disburse or receive funds. |
 | `payee_id` | `suppliers._id` or `customers._id` | References the supplier or customer record, depending on `payee_type` (`suppliers` or `customers`). |
 | `details.reference_id` | Collection specified by `details.reference_type` | References the source document. For example, `finance_payment_orders._id` when `details.reference_type` is `finance_payment_orders`. |
 | `details.target_detail_id` | `finance_payment_orders.details._id` | References the specific row detail within the source document identified by `details.reference_id`. |

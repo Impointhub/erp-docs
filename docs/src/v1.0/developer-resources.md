@@ -7,16 +7,7 @@ Explains how data is organized and what kind of data can be stored in the system
 - [permissions](./schemas/permissions.md)
 - [roles](./schemas/roles.md)
 - [users](./schemas/users.md)
-- [supplier_groups](./schemas/supplier-groups.md)
-- [suppliers](./schemas/suppliers.md)
-- [customers_groups](./schemas/customer-groups.md)
-- [customers](./schemas/customers.md)
 - [chart_of_accounts](./schemas/chart-of-accounts.md)
-- [allocations](./schemas/allocations.md)
-- [journals](./schemas/journals.md)
-- [finance_payment_orders](./schemas/finance-payment-orders.md)
-- [bank_payments](./schemas/bank-payments.md)
-- [cash_payments](./schemas/cash-payments.md)
 
 ## Entity Relationship Diagram
 

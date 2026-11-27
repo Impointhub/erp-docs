@@ -6,7 +6,8 @@ A Chart of Accounts (COA) is a structured list of all accounts used by a company
 
 | 3.1.1.S Success Scenarios |
 | ---- |
-| [3.1.1.S1. Create chart of account succeeds.](./create/s1) |
+| [3.1.1.S1. Create chart of account group succeeds.](./create/s1) |
+| [3.1.1.S2. Create chart of account succeeds.](./create/s2) |
 
 | 3.1.1.F Failed Scenarios |
 | ---- |
@@ -41,7 +42,8 @@ A Chart of Accounts (COA) is a structured list of all accounts used by a company
 
 | 3.1.4.S Success Scenarios |
 | ---- |
-| [3.1.4.S1. Update chart of account succeeds.](./update/s1) |
+| [3.1.4.S1. Create chart of account group succeeds.](./create/s1) |
+| [3.1.4.S2. Update chart of account succeeds.](./update/s2) |
 
 | 3.1.4.F Failed Scenarios |
 | ---- |
@@ -49,6 +51,7 @@ A Chart of Accounts (COA) is a structured list of all accounts used by a company
 | [3.1.4.F2. Update chart of account fails when the user does not have required permission.](./update/f2) |
 | [3.1.4.F3. Update chart of account fails when required fields are missing.](./update/f3) |
 | [3.1.4.F4. Update chart of account fails when unique fields already exist.](./update/f4) |
+| [3.1.4.F5. Update chart of account fails when the account already used.](./update/f5) |
 
 #### 3.1.5. Delete Chart of Account
 
@@ -60,6 +63,7 @@ A Chart of Accounts (COA) is a structured list of all accounts used by a company
 | ---- |
 | [3.1.5.F1. Delete chart of account fails when the user is not authenticated.](./delete/f1) |
 | [3.1.5.F2. Delete chart of account fails when the user does not have required permission.](./delete/f2) |
+| [3.1.5.F3. Delete chart of account fails when the account already used.](./update/f3) |
 
 #### 3.1.6. Archive Chart of Account
 
