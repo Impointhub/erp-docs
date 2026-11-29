@@ -17,10 +17,13 @@
         "collapsed": true,
         "items": [
           { "text": "About", "link": "/v1.0/master/chart-of-accounts/about" },
+          { "text": "Create Group", "link": "/v1.0/master/chart-of-accounts/create-group" },
           { "text": "Create", "link": "/v1.0/master/chart-of-accounts/create" },
           { "text": "List", "link": "/v1.0/master/chart-of-accounts/list" },
           { "text": "Read", "link": "/v1.0/master/chart-of-accounts/read" },
+          { "text": "Update Group", "link": "/v1.0/master/chart-of-accounts/update-group" },
           { "text": "Update", "link": "/v1.0/master/chart-of-accounts/update" },
+          { "text": "Delete Group", "link": "/v1.0/master/chart-of-accounts/delete-group" },
           { "text": "Delete", "link": "/v1.0/master/chart-of-accounts/delete" },
           { "text": "Archive", "link": "/v1.0/master/chart-of-accounts/archive" },
           { "text": "Restore", "link": "/v1.0/master/chart-of-accounts/restore" }
