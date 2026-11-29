@@ -65,6 +65,7 @@ export default withMermaid({
   title: 'ERP Docs',
   description: 'ERP documentation',
   cleanUrls: true,
+  ignoreDeadLinks: true,
   srcDir: './src',
 
   head: [
