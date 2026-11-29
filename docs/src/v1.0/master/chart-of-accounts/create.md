@@ -2,7 +2,7 @@
 
 - Location: `/master/chart-of-accounts/create`
 - Required Permission: `chart-of-accounts:create`
-- Required Fields: `code` `name` `normal_balance` `is_group`
+- Required Fields: `name` `normal_balance`
 - Unique Fields: `code` `name`
 
 ## Scenarios

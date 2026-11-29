@@ -126,14 +126,14 @@ Level 1 keeps financial statement sections consistent even when users add new ac
 
 Level 2 and deeper levels contain accounts created by users and linked through `parent_id`:
 
-- Set `is_group: false` when an account acts as a sub-group or header node that holds child accounts.
-- Set `is_group: true` when an account is a detail account where journal entries, payments, purchases, and sales post transactions.
+- Set `is_group: true` when an account acts as a sub-group or header node that holds child accounts.
+- Set `is_group: false` when an account is a detail account where journal entries, payments, purchases, and sales post transactions.
 
 ### Posting and Reporting Rules
 
-- Transactions only post to accounts where `is_group` is `true`.
+- Transactions only post to accounts where `is_group` is `false`.
 - Level 0 and Level 1 act as structural grouping levels for tree display and financial report totals.
-- Any account at Level 2 or deeper can have child accounts if `is_group` is `false`, or act as a final posting account if `is_group` is `true`.
+- Any account at Level 2 or deeper can have child accounts if `is_group` is `true`, or act as a final posting account if `is_group` is `false`.
 
 ### Example 1. (Default)
 

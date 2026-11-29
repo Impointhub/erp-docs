@@ -1,5 +1,8 @@
 # Create Chart of Account Group
 
+A Group Account is a parent account used to organize related accounts in a Chart of Accounts.
+It provides a hierarchical structure that makes accounts easier to manage, navigate, and understand.
+
 - Location: `/master/chart-of-accounts/create-group`
 - Required Permission: `chart-of-accounts:create`
 - Required Fields: `name`
