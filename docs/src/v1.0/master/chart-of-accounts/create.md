@@ -9,8 +9,7 @@
 
 | 3.1.1.S Success Scenarios |
 | ---- |
-| [3.1.1.S1. Create chart of account group succeeds.](./create/s1) |
-| [3.1.1.S2. Create chart of account succeeds.](./create/s2) |
+| [3.1.1.S1. Create chart of account succeeds.](./create/s1) |
 
 | 3.1.1.F Failed Scenarios |
 | ---- |

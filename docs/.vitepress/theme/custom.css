@@ -43,3 +43,80 @@
 .landscape-img:hover {
   box-shadow: 0 6px 6px rgba(0, 0, 0, 0.3);
 }
+
+.medium-zoom-overlay {
+  z-index: 100;
+}
+.medium-zoom-image--opened {
+  z-index: 101;
+}
+
+.scenario-table {
+  display: table;
+  width: 100%;
+}
+
+/* desktop: 2nd column shrinks to fit its content */
+.scenario-table th:nth-child(2),
+.scenario-table td:nth-child(2) {
+  width: 1%;
+  min-width: 320px;
+}
+
+.scenario-table th:nth-child(2) {
+  white-space: nowrap;
+}
+
+/* responsive image: never wider than 240px or its container */
+.scenario-table td:nth-child(2) img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(240px, 100%);
+  max-height: 480px; /* limits tall portrait mockups */
+  object-fit: contain;
+}
+
+.scenario-table td {
+  vertical-align: top;
+}
+
+/* mobile: stack text and image */
+@media (max-width: 640px) {
+  .scenario-table,
+  .scenario-table tbody,
+  .scenario-table tr,
+  .scenario-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .scenario-table thead {
+    display: none;
+  }
+
+  .scenario-table tr {
+    border-top: 1px solid var(--vp-c-divider);
+  }
+
+  .scenario-table td {
+    border: 0;
+  }
+
+  .scenario-table td:nth-child(2) {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  /* hide the empty image cell on rows without a ref */
+  .scenario-table td:nth-child(2):empty {
+    display: none;
+  }
+
+  .scenario-table td:nth-child(2) img {
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    margin: 0;
+  }
+}

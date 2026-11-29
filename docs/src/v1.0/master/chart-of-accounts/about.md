@@ -6,6 +6,19 @@ aside: true
 
 A Chart of Accounts (COA) is a structured list of all accounts used by a company to record financial transactions. It organizes accounts into categories so transactions can be recorded properly and financial reports can be generated automatically.
 
+| Features |
+| --- |
+| [3.1.1. Create Chart of Account Group](./create-group) |
+| [3.1.2. Create Chart of Account](./create) |
+| [3.1.3. List Chart of Accounts](./list) |
+| [3.1.4. Read Chart of Account](./read) |
+| [3.1.5. Update Chart of Account Group](./update-group) |
+| [3.1.6. Update Chart of Account](./update) |
+| [3.1.7. Delete Chart of Account Group](./delete-group) |
+| [3.1.8. Delete Chart of Account](./delete) |
+| [3.1.9. Archive Chart of Account](./archive) |
+| [3.1.10. Restore Chart of Account](./restore) |
+
 ## Grouping
 
 Grouping Chart of Accounts by **`type`** and **`category`** gives your financial reports a clear hierarchy so numbers roll up into the right sections automatically without hardcoding account numbers in report queries.

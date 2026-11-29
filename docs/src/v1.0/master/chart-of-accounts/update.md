@@ -7,8 +7,7 @@
 
 | 3.1.4.S Success Scenarios |
 | ---- |
-| [3.1.4.S1. Create chart of account group succeeds.](./create/s1) |
-| [3.1.4.S2. Update chart of account succeeds.](./update/s2) |
+| [3.1.4.S1. Update chart of account succeeds.](./update/s1) |
 
 | 3.1.4.F Failed Scenarios |
 | ---- |
