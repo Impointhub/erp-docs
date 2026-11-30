@@ -5,6 +5,10 @@
 - Required Fields: `name` `normal_balance`
 - Unique Fields: `code` `name`
 
+::: info
+The `normal_balance` field uses radio buttons, so exactly one option must always be selected. Users cannot deselect the selected option without choosing another option, ensuring the required value is fulfilled.
+:::
+
 ## Scenarios
 
 | 3.1.2.S Success Scenarios |
