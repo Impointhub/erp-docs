@@ -13,4 +13,4 @@
 | ---- |
 | [3.1.8.F1. Delete chart of account fails when the user is not authenticated.](./delete/f1) |
 | [3.1.8.F2. Delete chart of account fails when the user does not have required permission.](./delete/f2) |
-| [3.1.8.F3. Delete chart of account fails when the account is referenced by other modules.](./update/f3) |
+| [3.1.8.F3. Delete chart of account fails when the account is referenced by other modules.](./delete/f3) |

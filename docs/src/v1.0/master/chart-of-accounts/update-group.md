@@ -15,4 +15,4 @@
 | [3.1.5.F2. Update chart of account group fails when the user does not have required permission.](./update-group/f2) |
 | [3.1.5.F3. Update chart of account group fails when required fields are missing.](./update-group/f3) |
 | [3.1.5.F4. Update chart of account group fails when unique fields already exist.](./update-group/f4) |
-| [3.1.5.F5. Update chart of account group fails when the account already used.](./update-group/f5) |
+| [3.1.5.F5. Update chart of account group fails when the group has child accounts.](./update-group/f5) |

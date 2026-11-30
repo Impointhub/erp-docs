@@ -62,6 +62,7 @@ A Chart of Accounts (COA) is a structured list of all accounts used by a company
 | [3.1.5.F2. Update chart of account group fails when the user does not have required permission.](../master/chart-of-accounts/update-group/f2) |
 | [3.1.5.F3. Update chart of account group fails when required fields are missing.](../master/chart-of-accounts/update-group/f3) |
 | [3.1.5.F4. Update chart of account group fails when unique fields already exist.](../master/chart-of-accounts/update-group/f4) |
+| [3.1.5.F5. Update chart of account group fails when the group has child accounts.](../master/chart-of-accounts/update-group/f5) |
 
 #### 3.1.6. Update Chart of Account
 
@@ -87,7 +88,7 @@ A Chart of Accounts (COA) is a structured list of all accounts used by a company
 | ---- |
 | [3.1.7.F1. Delete chart of account group fails when the user is not authenticated.](../master/chart-of-accounts/delete-group/f1) |
 | [3.1.7.F2. Delete chart of account group fails when the user does not have required permission.](../master/chart-of-accounts/delete-group/f2) |
-| [3.1.7.F3. Delete chart of account group fails when the account is referenced by other modules.](../master/chart-of-accounts/delete-group/f3) |
+| [3.1.7.F3. Delete chart of account group fails when the group has child accounts.](../master/chart-of-accounts/delete-group/f3) |
 
 #### 3.1.8. Delete Chart of Account
 
