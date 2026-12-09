@@ -5,7 +5,7 @@ It provides a hierarchical structure that makes accounts easier to manage, navig
 
 - Location: `/master/chart-of-accounts/create-group`
 - Required Permission: `chart-of-accounts:create`
-- Required Fields: `name`
+- Required Fields: `code` `name`
 - Unique Fields: `code` `name`
 
 ## Scenarios

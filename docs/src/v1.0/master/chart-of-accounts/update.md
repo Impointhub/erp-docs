@@ -2,6 +2,8 @@
 
 - Location: `/master/chart-of-accounts/:id/edit`
 - Required Permission: `chart-of-accounts:update`
+- Required Fields: `code` `name` `normal_balance`
+- Unique Fields: `code` `name`
 
 ## Scenarios
 

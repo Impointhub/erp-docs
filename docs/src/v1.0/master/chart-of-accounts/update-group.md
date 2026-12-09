@@ -2,6 +2,8 @@
 
 - Location: `/master/chart-of-accounts/:id/edit-group`
 - Required Permission: `chart-of-accounts:update`
+- Required Fields: `code` `name`
+- Unique Fields: `code` `name`
 
 ## Scenarios
 
