@@ -26,6 +26,7 @@ Each permission follows the `resource:action` naming convention:
 | `administrator` | `administrator:module` |
 | `users` | `users:create` `users:read` `users:update` `users:delete` |
 | `roles` | `roles:create` `roles:read` `roles:update` `roles:delete` |
+| `audit-logs` | `audit-logs:module` |
 | `master` | `master:module` |
 | `suppliers` | `suppliers:create` `suppliers:read` `suppliers:update` `suppliers:delete` |
 | `customers` | `customers:create` `customers:read` `customers:update` `customers:delete` |
