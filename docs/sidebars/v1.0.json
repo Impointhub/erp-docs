@@ -13,6 +13,21 @@
     ]
   },
   {
+    "text": "Administrator",
+    "link": "/v1.0/administrator/",
+    "items": [
+      {
+        "text": "Audit Logs",
+        "collapsed": true,
+        "items": [
+          { "text": "About", "link": "/v1.0/administrator/audit-logs/about" },
+          { "text": "List", "link": "/v1.0/administrator/audit-logs/list" },
+          { "text": "Read", "link": "/v1.0/administrator/audit-logs/read" }
+        ]
+      }
+    ]
+  },
+  {
     "text": "Master",
     "link": "/v1.0/master/",
     "items": [
